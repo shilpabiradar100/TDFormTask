@@ -1,0 +1,12 @@
+ <div class="row">
+    <div class="col-md-4 mb-4 mb-md-0" >
+       <app-product-form> </app-product-form>
+    </div>
+    <div class="col-md-8">
+        <app-product-card
+        [prodObj]="product"
+        *ngFor="let product of prodsArr"> 
+
+        </app-product-card>
+    </div>
+</div>

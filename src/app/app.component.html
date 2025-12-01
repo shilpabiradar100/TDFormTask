@@ -1,0 +1,188 @@
+
+<div class="container mt-5">
+  <div class="row">
+  <div class="col-12">
+        <!-- <button mat-raised-button color="primary">Primary</button> -->
+       <app-products-dashboard> </app-products-dashboard>
+  </div>
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- ****************************************************************************************************************** -->
+<!-- <div class="container mt-5">
+  <div class="row">
+    <div class="col-md-8">
+       < <h2>  TD Form Chekbox Radio & Patchvalue  </h2> -->
+      <!-- #Signup ha angularch form gena sathi write kel aahe  -->
+      <!-- <form  #SignUp="ngForm" (ngSubmit)="OnSignUp()"> -->
+        <!-- *****************username -->
+         <!-- <div ngModelGroup="usersInfo">
+                  <div class="form-group">
+          <label for="userName"> Username*</label>
+          <input type="text" 
+          required 
+          ngModel
+          #userName="ngModel"
+          name="username" 
+          id="username" 
+          class="form-control"
+          pattern="[a-zA-Z]+"
+          minlength="6"
+          maxlength="12"
+          >
+
+       <strong
+        *ngIf="userNameMaxLengthFlag" class="text-danger">
+      maxlength of username  should be 12
+      
+       </strong> -->
+
+
+        <!-- control requied error aasl tr work honar  -->
+          <!-- <strong
+            *ngIf="userName.touched && userName.invalid && userName.hasError('required')"
+           class="text-danger">
+              Username is a required field.
+          </strong>
+
+
+          <strong 
+          
+          *ngIf="userName.dirty && userName.hasError('pattern')"
+          Class="text-danger">
+              Invalid Pattern
+          </strong> -->
+
+          <!-- dirty show kro = aapn input box mday type krtoy tevach 6 number puday jaun nahiy lagich error dakhv taya sathi dirty use kel aahe . -->
+          <!-- <strong 
+           *ngIf="userName.dirty && userName.hasError ('minlength')"
+          class="text-danger">
+            minlength of userName should be 6  
+            {{userName.errors?.['minlength'].requiredLength}} and the actual length is 
+            {{userName.errors?.['minlength'].actualLength}}
+
+          </strong>
+         </div> -->
+ <!-- ******email**************************************************** -->
+         <!-- <div class="form-group">
+          <label for="email"> Email*</label>
+          <input type="text"
+           required 
+           ngModel
+           name="Email" 
+            id="email" 
+          #email="ngModel"
+          class="form-control"
+          pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+         > -->
+    <!-- email vr required error aasl tr ch Invalid error yet  -->
+         <!-- <strong class="text-danger" *ngIf="email.touched && email.hasError('required')">
+          Email is required field.
+         </strong>
+
+         <strong class="text-danger" *ngIf="email.dirty && email.hasError('pattern')">
+             Invalid Email Id Pattern
+         </strong>
+  
+         </div>
+
+         </div> -->
+        
+          <!-- ********************************************************************** -->
+  
+        <!-- *******************Secert Question******************************************************************************* -->
+       <!-- <div class="form-group">
+         <label for="secQuestion"> Secert Question </label>
+         <select name="secQuestion" #secQuestion="ngModel" required ngModel id="secQuestion" class="form-control"> 
+            <option value="favrtBook"> Favourite Book </option>
+            <option value="Favourite"> Favourite Sport</option>
+         </select>
+
+         <strong class="text-danger" *ngIf="secQuestion.touched && secQuestion.hasError('required')">
+            secert Question is a mandatroy field.
+          </strong>
+       </div> -->
+
+
+       <!-- *********************************************** -->
+      <!-- <div class="form-group">
+        <label for="answer">Answer </label>
+        <textarea name="answer" #answer="ngModel" required ngModel id="answer" class="form-control" rows="4"> </textarea>
+
+        <strong class="text-danger" *ngIf="answer.touched && answer.hasError('required')"> 
+          Answer is a mandatroy field 
+        </strong>
+      </div> -->
+
+      <!--**************** checkbox************************* -->
+      <!-- <div class="form-group">
+        <label  for="isSubscribe">  
+          <input type="checkbox" ngModel name="isSubscribe" id="isSubscribe">
+          scbscibe for daily emails
+        </label>
+      </div> -->
+
+
+      <!-- **********************************************mode of contact radio button ********************************* -->
+       <!-- <div class="form-group">
+         <label for="mocphone" class="mr-3">
+            <input type="radio"  value="phone" name="moc" ngModel id="mocphone"> phone 
+         </label>
+
+         <label for="mocemail">
+            <input type="radio"  value="email"  ngModel name="moc" ngModel id="mocemail"> email
+         </label>
+       </div> -->
+<!-- ***********************multple radio button aahe tr array pahijay aani tayala ngfor ni iterate kraych  -->
+  <!-- <div class="form-group">
+    <label  class="mr-2" [for]="moc.mode" *ngFor="let moc of mocArr">
+        <input type="radio"  ngModel [value]="moc.mode" name="moc" [id]="moc.mode">
+          {{moc.mode}}
+    </label>
+  </div> -->
+
+         <!-- <button type="submit"
+          [disabled]="SignUp.invalid"
+         class="btn btn-primary btn-sm">SignUp </button>
+      </form> -->
+    <!-- </div>
+
+    <div class="col-md-4 mb-5">
+      <button 
+       (click)="onEdit()"
+      class="btn btn info">
+        Edit UserDetails
+      </button>
+      {{SignUp.value | json}}
+    </div>
+  </div>
+</div> --> 

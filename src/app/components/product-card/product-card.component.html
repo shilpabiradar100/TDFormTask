@@ -1,0 +1,21 @@
+<!-- {{prodObj | json}} -->
+
+<mat-card
+[ngClass]="{
+  'asProduct' : prodObj.productType === 'Product',
+  'bg-bg-warning' : prodObj.productType === 'Catlog'
+}"
+ class="example-card mb-4">
+  <mat-card-subtitle>Dog Breed</mat-card-subtitle>
+  <mat-card-title>{{prodObj.productName}}</mat-card-title>
+  <mat-card-content>
+    
+    <p>{{prodObj.productDescription}}</p>
+  </mat-card-content>
+  <!-- <mat-divider inset></mat-divider> -->
+  <mat-card-actions>
+    <button mat-raised-button color="primary">Edit</button>
+    <button mat-raised-button color="warn">Remove</button>
+  </mat-card-actions>
+ 
+</mat-card>
